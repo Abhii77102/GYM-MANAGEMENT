@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Edit Member</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Edit Member</h2>
+    <form method="post">
+      <input name="name" placeholder="Name" value="{{member[1]}}" required>
+      <input name="age" type="number" placeholder="Age" value="{{member[2]}}" required>
+      <input name="phone" placeholder="Phone" value="{{member[3]}}" required>
+      <input name="membership" placeholder="Membership Type" value="{{member[4]}}" required>
+      <input name="date" type="date" value="{{member[5]}}" required>
+      <button type="submit">Update Member</button>
+    </form>
+    <div class="button-group" style="margin-top: 20px;">
+      <a href="/members" class="btn btn-primary">Back to Members</a>
+    </div>
+  </div>
+</body>
+</html>
